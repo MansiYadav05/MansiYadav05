@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="mansiFooterTitle mansiFooterDesc">
+  <title id="mansiFooterTitle">Mansi Yadav — full-stack development</title>
+  <desc id="mansiFooterDesc">A minimal burgundy footer with a softly animated fine line.</desc>
+  <defs>
+    <linearGradient id="mansiFooterBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="0.52" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#451126"/>
+    </linearGradient>
+    <linearGradient id="mansiFooterLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D"/>
+      <stop offset="0.5" stop-color="#E5B5C7"/>
+      <stop offset="1" stop-color="#701A3D"/>
+      <animate attributeName="x1" values="0;0.5;0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.5;1" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="96" rx="6" fill="url(#mansiFooterBase)"/>
+  <path d="M36 28H1164" stroke="#E5B5C7" stroke-opacity="0.18"/>
+  <path d="M36 68H1164" stroke="#E5B5C7" stroke-opacity="0.18"/>
+  <path d="M36 28H1164" stroke="#C77B9B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path class="mansiFooterMotion" d="M36 28H1164" stroke="url(#mansiFooterLine)" stroke-width="1.5"/>
+  <text x="42" y="54" fill="#F8F0F3" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.5">MANSI YADAV</text>
+  <text x="1158" y="54" text-anchor="end" fill="#E5B5C7" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1">FULL-STACK DEVELOPMENT</text>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .mansiFooterMotion { display: none; }
+    }
+  </style>
+</svg>

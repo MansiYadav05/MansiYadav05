@@ -1,22 +1,65 @@
-# About Me:
-🚀 Aspiring Full Stack Developer.. Currently, passionate about building impactful digital experiences — from pixel-perfect frontends to scalable backends.<br>🌐 I love crafting modern web applications that solve real-world problems and deliver seamless user experiences.<br>🤖 Deeply fascinated by AI & Machine Learning.<br>💡 I believe great software changes lives.<br>🔨 Currently building, breaking, and learning — because growth never stops.<br>🌱 Always leveling up my skills, exploring new technologies, and pushing the boundaries of what's possible.<br>🤝 Open to collaborating on exciting projects — especially those that blend Web + AI to create something extraordinary.<br>⚡ Fun fact: I don't just write code — I craft solutions. Every bug is a puzzle, and every feature is a story waiting to be told.
+<div align="center">
+  <img src="assets/mansi-hero.svg" alt="Mansi Yadav — MERN Stack Developer and Full-Stack Developer" width="100%">
+</div>
 
+<p align="center">
+  <a href="https://github.com/MansiYadav05">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/mansi-yadav-fdg1538/">LinkedIn</a> ·
+  <a href="mailto:mansiydv3112@gmail.com">Email</a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/mansi-yadav-fdg1538) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mansiydv3112@gmail.com) 
+## Profile
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=flat&logo=jinja&logoColor=black) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MansiYadav05&theme=date_night&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=MansiYadav05&theme=date_night&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MansiYadav05&theme=date_night&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+I’m Mansi Yadav, a full-stack developer focused on building practical web applications with React, TypeScript, Node.js, and Express. I enjoy working across the product: shaping clear interfaces, designing APIs, and connecting them to dependable data and AI services.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## Education
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MansiYadav05&limit=5&theme=date_night&combine_all_yearly_contributions=true)
+**Dr. D. Y. Patil Arts, Commerce & Science College, Pune**<br>
+Bachelor of Science in Computer Application (BSc CA) · Expected graduation: 2027<br>
+CGPA: **9.59/10**<br>
+Relevant coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Computer Networks
 
----
-[![](https://visitcount.itsvg.in/api?id=MansiYadav05&icon=6&color=4)](https://visitcount.itsvg.in)
+## Selected Work
+
+| Project | What it does | Stack and links |
+| --- | --- | --- |
+| **AES Industrial ERP** | Workforce and task management with public, employee, and administrator experiences, including attendance, payroll, and content management. | React, TypeScript, Express, SQLite, Firebase · [Repository](https://github.com/MansiYadav05/aes-erp-website) |
+| **Eco Scan** | Classifies household waste from text or images and provides disposal guidance; includes a rule-based fallback. | React, TypeScript, Express, Gemini 2.5 Flash · [Live app](https://eco-scan-pearl.vercel.app/) · [Repository](https://github.com/MansiYadav05/eco-scan) |
+| **Medi-Speak** | Turns medical reports into structured plain-language insights, with PII scrubbing, follow-up Q&A, and authenticated history. | React, Vite, Tailwind CSS, Gemini API, Firebase, Docker · [Live app](https://medi-speak-s7b8.vercel.app/) · [Repository](https://github.com/MansiYadav05/medi-speak) |
+
+## Skills
+
+- **Frontend:** React, JavaScript, TypeScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Vite
+- **Backend:** Node.js, Express.js, Flask, REST API design, JWT authentication, Gemini API integration
+- **Databases and services:** PostgreSQL, MySQL, SQLite, MongoDB, Firebase Authentication, Firestore
+- **Computer science:** Data Structures & Algorithms, Object-Oriented Design, Database Design & Normalization, System Design Fundamentals
+- **Tools and platforms:** Git, GitHub, Docker, Render, Vercel
+
+## Achievements & Certifications
+
+- Campus Mantri (Campus Ambassador) Program, GeeksforGeeks · July 2026
+- GirlScript Summer of Code (GSSoC) 2026 contributor
+- GenAI Virtual Internship, SmartBridge · 2025
+- Deloitte Virtual Internship, Forage · 2025
+- Java Completion Certificate, Simplilearn · 2026
+- Database Management System, NPTEL · 2025
+- ReactJS Course Completion Certificate, Success Institute of Technology · 2025
+- Power BI Course Completion, Sujata Institute of Technology · 2024
+
+## GitHub Contributions
+
+<a href="https://github.com/MansiYadav05?tab=overview#contributions">
+  <img src="https://ghchart.rshah.org/701A3D/MansiYadav05" alt="Live GitHub contribution heatmap for MansiYadav05" width="100%">
+</a>
+
+The heatmap reflects GitHub contribution activity; no contribution totals or rankings are estimated here.
+
+## Find Me
+
+- [GitHub](https://github.com/MansiYadav05)
+- [LinkedIn](https://www.linkedin.com/in/mansi-yadav-fdg1538/)
+- [Email](mailto:mansi.yadav3105@gmail.com)
+
+<div align="center">
+  <img src="assets/mansi-footer.svg" alt="Mansi Yadav — full-stack development" width="100%">
+</div>
