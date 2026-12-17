@@ -50,10 +50,14 @@ Relevant coursework: Data Structures & Algorithms, Object-Oriented Programming, 
 
 Recognition earned for participation and contributions during **GirlScript Summer of Code 2026**.
 
-| | | |
-| --- | --- | --- |
-| <img src="assets/images/gssoc-badge-role_contributor.png" alt="GSSoC 2026 Contributor badge" width="220"><br>**Contributor** | <img src="assets/images/gssoc-badge-rising_star.png" alt="GSSoC 2026 Rising Star badge" width="220"><br>**Rising Star** | <img src="assets/images/gssoc-badge-first_steps.png" alt="GSSoC 2026 First Step badge" width="220"><br>**First Step** |
-| <img src="assets/images/gssoc-badge-point_scorer.png" alt="GSSoC 2026 Point Scorer badge" width="220"><br>**Point Scorer** | <img src="assets/images/gssoc-badge-bounty_hunter.png" alt="GSSoC 2026 Bounty Hunter badge" width="220"><br>**Bounty Hunter** | |
+<div align="center">
+
+| | |
+| --- | --- |
+| <img src="assets/images/gssoc-badge-role_contributor.png" alt="GSSoC 2026 Contributor badge" width="220"><br><b>Contributor</b> | <img src="assets/images/gssoc-badge-rising_star.png" alt="GSSoC 2026 Rising Star badge" width="220"><br><b>Rising Star</b> |
+| <img src="assets/images/gssoc-badge-point_scorer.png" alt="GSSoC 2026 Point Scorer badge" width="220"><br><b>Point Scorer</b> | <img src="assets/images/gssoc-badge-bounty_hunter.png" alt="GSSoC 2026 Bounty Hunter badge" width="220"><br><b>Bounty Hunter</b> |
+
+</div>
 
 ## GitHub Contributions
 
