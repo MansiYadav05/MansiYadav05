@@ -46,6 +46,15 @@ Relevant coursework: Data Structures & Algorithms, Object-Oriented Programming, 
 - ReactJS Course Completion Certificate, Success Institute of Technology · 2025
 - Power BI Course Completion, Sujata Institute of Technology · 2024
 
+## 🌟 GSSoC 2026 Badge Collection
+
+Recognition earned for participation and contributions during **GirlScript Summer of Code 2026**.
+
+| | | |
+| --- | --- | --- |
+| <img src="assets/images/gssoc-badge-role_contributor.png" alt="GSSoC 2026 Contributor badge" width="220"><br>**Contributor** | <img src="assets/images/gssoc-badge-rising_star.png" alt="GSSoC 2026 Rising Star badge" width="220"><br>**Rising Star** | <img src="assets/images/gssoc-badge-first_steps.png" alt="GSSoC 2026 First Step badge" width="220"><br>**First Step** |
+| <img src="assets/images/gssoc-badge-point_scorer.png" alt="GSSoC 2026 Point Scorer badge" width="220"><br>**Point Scorer** | <img src="assets/images/gssoc-badge-bounty_hunter.png" alt="GSSoC 2026 Bounty Hunter badge" width="220"><br>**Bounty Hunter** | |
+
 ## GitHub Contributions
 
 <a href="https://github.com/MansiYadav05?tab=overview#contributions">
